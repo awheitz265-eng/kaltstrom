@@ -8,4 +8,7 @@ Dieses Repository über **Code → Download ZIP** herunterladen, entpacken und `
 
 Auf Touch-Geräten erscheinen die Steuerelemente im Spiel; am Computer funktionieren WASD oder Pfeiltasten. Escape pausiert das Rennen.
 
-**Stand:** 0.6.0-rc3.
+## Stand 0.7.0-rc1
+
+Testfassung mit sechs unterscheidbaren Fahrprofilen, neuem Motor-, Schalt- und Reifensound und sichtbaren Kollisionsschäden. Ein Streifer bleibt optisch; härtere Treffer können Lenkung und Antrieb beeinträchtigen. Aufrichten behält den Schaden, ein Rennneustart setzt ihn zurück.
+
